@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>請我喝咖啡 ☕ — FF14 家具規劃工具</title>
+  <link rel="icon" href="./favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background: #0B0B0B; color: #e6edf3;
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 32px 16px;
+    }
+
+    .card {
+      background: #161b22; border: 1px solid #30363d;
+      border-radius: 14px; padding: 40px 36px;
+      max-width: 480px; width: 100%;
+      display: flex; flex-direction: column; gap: 28px;
+    }
+
+    .top { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+    .avatar {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: rgba(201,168,76,0.13); border: 2px solid #9a7830;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cinzel', serif; font-size: 24px; font-weight: 600; color: #e6b928;
+    }
+    .hero-name {
+      font-family: 'Cinzel', serif; font-size: 32px; font-weight: 700;
+      color: #D90429; letter-spacing: .12em;
+      line-height: 1;
+    }
+    h1 { font-family: 'Cinzel', serif; font-size: 20px; font-weight: 600; color: #e6b928; letter-spacing: .06em; }
+    .sub { font-size: 12px; color: #6e7681; line-height: 1.6; }
+
+    .section-title {
+      font-size: 10px; color: #8b949e; letter-spacing: .08em;
+      text-transform: uppercase; font-weight: 600; margin-bottom: 2px;
+    }
+
+    .tiers { display: flex; flex-direction: column; gap: 10px; }
+    .tier-btn {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 18px; border-radius: 9px;
+      border: 1px solid #30363d; background: #1c2128;
+      color: #e6edf3; text-decoration: none;
+      font-family: inherit; font-size: 14px; font-weight: 500;
+      cursor: pointer; transition: all .15s;
+    }
+    .tier-btn:hover { border-color: #e6b928; background: #22272e; box-shadow: 0 0 12px rgba(201,168,76,0.15); }
+    .tier-btn.featured { border-color: #9a7830; background: rgba(201,168,76,0.08); }
+    .tier-btn.featured:hover { box-shadow: 0 0 16px rgba(201,168,76,0.25); }
+    .tier-label { display: flex; align-items: center; gap: 8px; }
+    .tier-badge {
+      font-size: 10px; padding: 2px 7px; border-radius: 4px;
+      background: rgba(201,168,76,0.15); border: 1px solid #9a7830;
+      color: #c9a84c; font-weight: 600;
+    }
+    .tier-price { font-family: 'Cinzel', serif; font-size: 16px; color: #e6b928; font-weight: 600; }
+
+    .monthly { display: flex; flex-direction: column; gap: 10px; }
+    .monthly-btn {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 18px; border-radius: 9px;
+      border: 1px solid #5865f2; background: rgba(88,101,242,0.08);
+      color: #e6edf3; text-decoration: none;
+      font-family: inherit; font-size: 14px; font-weight: 500;
+      cursor: pointer; transition: all .15s;
+    }
+    .monthly-btn:hover { background: rgba(88,101,242,0.16); box-shadow: 0 0 12px rgba(88,101,242,0.2); }
+    .monthly-price { font-family: 'Cinzel', serif; font-size: 16px; color: #7c86ff; font-weight: 600; }
+
+    .note { font-size: 11px; color: #6e7681; text-align: center; line-height: 1.6; }
+    .note a { color: #9a7830; text-decoration: none; }
+    .note a:hover { color: #e6b928; }
+
+    .back {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 8px 16px; border-radius: 6px; border: 1px solid #30363d;
+      background: #21262d; color: #8b949e; text-decoration: none;
+      font-size: 12px; font-family: inherit; transition: all .14s;
+      align-self: center;
+    }
+    .back:hover { background: #2d333b; color: #e6edf3; border-color: #e6b928; }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="top">
+      <div class="avatar">若真</div>
+            <div class="fade-in">
+        <div class="hero-name">
+          RuoJin
+        </div>
+      </div>
+      <h1>請我喝咖啡 ☕</h1>
+      <p class="sub">
+        感謝你使用 FF14 家具規劃工具！<br />
+        你的支持讓這個工具能持續更新與維護 ♡
+      </p>
+    </div>
+
+    <!-- 一次性 -->
+    <div>
+      <div class="section-title">一次性支持 ☕ </div>
+      <div class="tiers">
+        <a href="https://buy.stripe.com/cNicN5b6b08e2f4b756Na00" target="_blank" class="tier-btn">
+          <span class="tier-label">請我喝杯咖啡 ☕</span>
+          <span class="tier-price">£2.99</span>
+        </a>
+        <a href="https://buy.stripe.com/aFa00ja273kqf1Qgrp6Na01" target="_blank" class="tier-btn featured">
+          <span class="tier-label">
+            支持開發 ❤️
+            <span class="tier-badge">推薦</span>
+          </span>
+          <span class="tier-price">£5.99</span>
+        </a>
+        <a href="https://buy.stripe.com/bJe3cv4HN5sy1b03ED6Na02" target="_blank" class="tier-btn">
+          <span class="tier-label">大大力地支持！🚀</span>
+          <span class="tier-price">£10.00</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 每月訂閱 -->
+    <div>
+      <div class="section-title">🔁 每月訂閱</div>
+      <div class="monthly">
+        <a href="https://buy.stripe.com/cNibJ12zF9IO4nc8YX6Na03" target="_blank" class="monthly-btn">
+          <span class="tier-label">☕ 每月請我喝杯咖啡</span>
+          <span class="monthly-price">£4.99/ 月</span>
+        </a>
+      </div>
+    </div>
+
+    <p class="note">
+      付款由 <a href="https://stripe.com" target="_blank">Stripe</a> 安全處理。<br />
+      有任何問題請到 <a href="https://discord.com/invite/qnbpYnYV65" target="_blank">Discord</a> 聯絡若真。
+    </p>
+
+    <a href="https://ruoruojinjin.github.io/ff14_HousingItems_Tracker/" class="back">← 回到家具規劃工具</a>
+
+  </div>
+</body>
+</html>
